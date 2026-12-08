@@ -5,7 +5,7 @@ gem "rails", "~> 7.2.2", ">= 7.2.2.2"
 # Use postgresql as the database for Active Record
 gem "pg", "~> 1.1"
 gem "bcrypt", "~> 3.1"
-gem "activerecord-session_store", "~> 2.1"
+gem "activerecord-session_store", "~> 2.3"
 # Use the Puma web server [https://github.com/puma/puma]
 gem "puma", ">= 5.0"
 # Build JSON APIs with ease [https://github.com/rails/jbuilder]
